@@ -1,11 +1,15 @@
 # GALBIATI LAUNCHER
 
+Per modificare il launcher con Claude Code o manualmente, seguire [`CLAUDE.md`](CLAUDE.md)
+e il [`processo delle modifiche`](docs/processo_modifiche.md).
+
 Installa, apre e aggiorna le app sviluppate internamente a Galbiati Costruzioni Meccaniche (oggi HEIDENHAIN-SIEMENS
 CONVERTER) su **Windows** e **macOS (Apple Silicon)**.
 
 ## Scaricare il launcher
 
-Dalla pagina **[Releases](../../releases/latest)** di questo repository, nessun account necessario:
+Dalla pagina **[Releases](https://github.com/giacomogaleotti2000/launcher-galbiati/releases/latest)**
+di questo repository, nessun account necessario:
 
 - Windows: `cnc-launcher-<versione>-windows-x64.zip` -> estrai, avvia `cnc-launcher.exe` e premi
   **Installa per questo utente** (si copia in `%LOCALAPPDATA%`, crea i collegamenti; nessuna password
